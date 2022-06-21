@@ -1,10 +1,11 @@
 {
-  "name": "vsc-leetcode-cli",
-  "version": "2.8.0",
+  "name": "@baoxi/vsc-leetcode-cli",
+  "version": "2.8.2",
   "description": "A cli tool to enjoy leetcode!",
   "engines": {
-    "node": ">=4"
+    "node": ">=12"
   },
+  "main": "lib/api.js",
   "bin": {
     "leetcode": "./bin/leetcode"
   },
@@ -40,8 +41,8 @@
     "tool"
   ],
   "author": {
-    "name": "Eric Wang",
-    "email": "skygragon@gmail.com"
+    "name": "libaoxi",
+    "email": "i@libaoxi.com"
   },
   "license": "MIT",
   "bugs": {
@@ -50,7 +51,7 @@
   "homepage": "https://github.com/leetcode-tools/leetcode-cli#readme",
   "dependencies": {
     "ansi-styles": "3.2.1",
-    "cheerio": "0.20.0",
+    "cheerio": "1.0.0-rc.5",
     "he": "1.2.0",
     "mkdirp": "^1.0.4",
     "moment": "^2.29.1",
